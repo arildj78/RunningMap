@@ -12,6 +12,7 @@ This file tracks important project decisions, constraints, and conventions.
 | Date | ID | Decision | Rationale | Impact |
 |---|---|---|---|---|
 | 2026-03-10 | D-001 | Initialize project with `README.md`, `.gitignore`, and this `AGENTS.md` log. | Start with lightweight structure and explicit decision tracking from day one. | Faster onboarding, cleaner Git history, and better long-term maintainability. |
+| 2026-03-10 | D-002 | Standardize project/repository name to `RunningMap` and set `origin` to GitHub (`arildj78/RunningMap`). | Keep local folder and remote naming consistent from the start. | Simpler collaboration, fewer path/repo mismatches, and cleaner future automation setup. |
 
 ## Open Questions
 - Project stack (language/framework)
